@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c# Assigment\\Labs Part2\\Labs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5656DD54-E5D6-4DB9-A761-B7A4AB973DA8}|Numbers Statistics\\Numbers Statistics.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c# assigment\\labs part2\\labs\\numbers statistics\\numbers statistics.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5656DD54-E5D6-4DB9-A761-B7A4AB973DA8}|Numbers Statistics\\Numbers Statistics.csproj|solutionrelative:numbers statistics\\numbers statistics.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Numbers Statistics",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c# Assigment\\Labs Part2\\Labs\\Numbers Statistics\\Numbers Statistics.csproj",
+              "RelativeDocumentMoniker": "Numbers Statistics\\Numbers Statistics.csproj",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c# Assigment\\Labs Part2\\Labs\\Numbers Statistics\\Numbers Statistics.csproj",
+              "RelativeToolTip": "Numbers Statistics\\Numbers Statistics.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-12T05:17:14.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

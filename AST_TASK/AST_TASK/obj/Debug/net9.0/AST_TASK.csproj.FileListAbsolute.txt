@@ -1,0 +1,14 @@
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\bin\Debug\net9.0\AST_TASK.exe
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\bin\Debug\net9.0\AST_TASK.deps.json
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\bin\Debug\net9.0\AST_TASK.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\bin\Debug\net9.0\AST_TASK.dll
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\bin\Debug\net9.0\AST_TASK.pdb
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.dll
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\refint\AST_TASK.dll
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.pdb
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\AST_TASK.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\AST_TASK\AST_TASK\obj\Debug\net9.0\ref\AST_TASK.dll

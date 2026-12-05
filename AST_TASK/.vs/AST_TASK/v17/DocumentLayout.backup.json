@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{911BDB1F-E334-40FE-B0C2-BA2BD506DF27}|AST_TASK\\AST_TASK.csproj|c:\\users\\royal\\desktop\\depi\\technical\\ast_task\\ast_task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{911BDB1F-E334-40FE-B0C2-BA2BD506DF27}|AST_TASK\\AST_TASK.csproj|solutionrelative:ast_task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{911BDB1F-E334-40FE-B0C2-BA2BD506DF27}|AST_TASK\\AST_TASK.csproj|c:\\users\\royal\\desktop\\depi\\technical\\ast_task\\ast_task\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{911BDB1F-E334-40FE-B0C2-BA2BD506DF27}|AST_TASK\\AST_TASK.csproj|solutionrelative:ast_task\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{911BDB1F-E334-40FE-B0C2-BA2BD506DF27}|AST_TASK\\AST_TASK.csproj|c:\\users\\royal\\desktop\\depi\\technical\\ast_task\\ast_task\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{911BDB1F-E334-40FE-B0C2-BA2BD506DF27}|AST_TASK\\AST_TASK.csproj|solutionrelative:ast_task\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\AST_TASK\\Address.cs",
+              "RelativeDocumentMoniker": "AST_TASK\\Address.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\AST_TASK\\Address.cs",
+              "RelativeToolTip": "AST_TASK\\Address.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T14:17:51.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Package.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\AST_TASK\\Package.cs",
+              "RelativeDocumentMoniker": "AST_TASK\\Package.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\AST_TASK\\Package.cs",
+              "RelativeToolTip": "AST_TASK\\Package.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA7wDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T14:13:11.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\AST_TASK\\Program.cs",
+              "RelativeDocumentMoniker": "AST_TASK\\Program.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\AST_TASK\\AST_TASK\\Program.cs",
+              "RelativeToolTip": "AST_TASK\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T14:09:20.764Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

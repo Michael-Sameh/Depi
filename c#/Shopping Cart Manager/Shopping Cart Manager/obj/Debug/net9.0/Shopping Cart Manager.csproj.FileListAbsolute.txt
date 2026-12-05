@@ -1,0 +1,14 @@
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\bin\Debug\net9.0\Shopping Cart Manager.exe
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\bin\Debug\net9.0\Shopping Cart Manager.deps.json
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\bin\Debug\net9.0\Shopping Cart Manager.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\bin\Debug\net9.0\Shopping Cart Manager.dll
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\bin\Debug\net9.0\Shopping Cart Manager.pdb
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.dll
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\refint\Shopping Cart Manager.dll
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.pdb
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\Shopping Cart Manager.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\c#\Shopping Cart Manager\Shopping Cart Manager\obj\Debug\net9.0\ref\Shopping Cart Manager.dll

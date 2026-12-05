@@ -1,0 +1,18 @@
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.csproj.AssemblyReference.cache
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\Smart Car Rental System.exe
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\Smart Car Rental System.deps.json
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\Smart Car Rental System.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\Smart Car Rental System.dll
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\Smart Car Rental System.pdb
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\ValidationHelper.dll
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\bin\Debug\net9.0\ValidationHelper.pdb
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Ca.B86999ED.Up2Date
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.dll
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\refint\Smart Car Rental System.dll
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.pdb
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\Smart Car Rental System.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\Smart Car Rental System\Smart Car Rental System\obj\Debug\net9.0\ref\Smart Car Rental System.dll

@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\fulltimeinstructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\fulltimeinstructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\parttimeinstructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\parttimeinstructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\branchmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\branchmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\departmentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\departmentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|c:\\users\\royal\\desktop\\depi\\technical\\c#\\task\\task\\courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DB8185-6A02-408E-A02D-361A0B0E0D61}|Task\\Task.csproj|solutionrelative:task\\courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 216,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Task\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\IPrintable.cs",
+              "RelativeToolTip": "Task\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:40:34.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentManager.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\DepartmentManager.cs",
+              "RelativeDocumentMoniker": "Task\\DepartmentManager.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\DepartmentManager.cs",
+              "RelativeToolTip": "Task\\DepartmentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:37:59.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BranchManager.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\BranchManager.cs",
+              "RelativeDocumentMoniker": "Task\\BranchManager.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\BranchManager.cs",
+              "RelativeToolTip": "Task\\BranchManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:30:46.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Manager.cs",
+              "RelativeDocumentMoniker": "Task\\Manager.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Manager.cs",
+              "RelativeToolTip": "Task\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:27:28.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Student.cs",
+              "RelativeDocumentMoniker": "Task\\Student.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Student.cs",
+              "RelativeToolTip": "Task\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:23:47.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Courses.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Courses.cs",
+              "RelativeDocumentMoniker": "Task\\Courses.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Courses.cs",
+              "RelativeToolTip": "Task\\Courses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:21:50.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FullTimeInstructor.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\FullTimeInstructor.cs",
+              "RelativeDocumentMoniker": "Task\\FullTimeInstructor.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\FullTimeInstructor.cs",
+              "RelativeToolTip": "Task\\FullTimeInstructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:20:15.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PartTimeInstructor.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\PartTimeInstructor.cs",
+              "RelativeDocumentMoniker": "Task\\PartTimeInstructor.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\PartTimeInstructor.cs",
+              "RelativeToolTip": "Task\\PartTimeInstructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:13:20.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Instructor.cs",
+              "RelativeDocumentMoniker": "Task\\Instructor.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Instructor.cs",
+              "RelativeToolTip": "Task\\Instructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:09:30.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Program.cs",
+              "RelativeDocumentMoniker": "Task\\Program.cs",
+              "ToolTip": "C:\\Users\\Royal\\Desktop\\depi\\technical\\c#\\Task\\Task\\Program.cs",
+              "RelativeToolTip": "Task\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T18:02:27.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

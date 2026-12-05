@@ -1,0 +1,56 @@
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.exe
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.deps.json
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\refint\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\c#\ATM Application\ATM Application\obj\Debug\net9.0\ref\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.exe
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.deps.json
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\bin\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\refint\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ATM Application.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application\ATM Application\obj\Debug\net9.0\ref\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\bin\Debug\net9.0\ATM Application.exe
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\bin\Debug\net9.0\ATM Application.deps.json
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\bin\Debug\net9.0\ATM Application.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\bin\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\bin\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\refint\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ATM Application.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  with class\ATM Application\obj\Debug\net9.0\ref\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\bin\Debug\net9.0\ATM Application.exe
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\bin\Debug\net9.0\ATM Application.deps.json
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\bin\Debug\net9.0\ATM Application.runtimeconfig.json
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\bin\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\bin\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfoInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.AssemblyInfo.cs
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.csproj.CoreCompileInputs.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\refint\ATM Application.dll
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.pdb
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ATM Application.genruntimeconfig.cache
+C:\Users\Royal\Desktop\depi\technical\c# Assigment\ATM Application Part 1 -  using class\ATM Application\obj\Debug\net9.0\ref\ATM Application.dll

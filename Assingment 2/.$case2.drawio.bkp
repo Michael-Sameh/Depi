@@ -1,0 +1,46 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="ntWCC1UDdpcTZhcPx6Ec">
+    <mxGraphModel dx="500" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;location&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;&lt;u&gt;num&lt;/u&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;sales office&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="240" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;employee&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="240" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;name&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;property&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="240" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;&lt;u&gt;id&lt;/u&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;zip&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;state&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;city&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="BJBOqlCUUTw8gNSZu7Js-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font size=&quot;3&quot;&gt;address&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
